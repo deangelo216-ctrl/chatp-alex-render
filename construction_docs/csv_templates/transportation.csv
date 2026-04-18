@@ -1,1 +1,1 @@
-trip_id,date,type,property_id,from_loc,to_loc,miles,hours,cost,vendor,receipt_id,notes
+trip_id,date,type,property_id,from_loc,to_loc,miles,mileage_rate,mileage_cost,parking_toll,other_cost,total_cost,hours,vendor,receipt_id,notes

@@ -1,1 +1,1 @@
-labor_id,date,property_id,room_id,trade_id,worker,hours,rate_per_hour,cost,description,photo_ids,notes
+labor_id,date,start_time,end_time,duration_hours,property_id,room_id,trade_id,activity_code,worker,base_rate,loaded_rate,override_rate,active_rate,labor_value,description,photo_ids,receipt_ids,exhibit_id,notes

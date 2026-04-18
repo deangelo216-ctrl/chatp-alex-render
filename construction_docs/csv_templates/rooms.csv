@@ -1,1 +1,1 @@
-room_id,property_id,name,floor,sqft,notes
+room_id,property_id,name,floor,original_sqft,adjusted_sqft,sqft_factor,notes
