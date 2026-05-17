@@ -1,0 +1,1 @@
+exhibit_id,title,property_id,room_id,trade_id,activity_code,date_range_start,date_range_end,labor_ids,photo_ids,receipt_ids,trip_ids,move_ids,rental_ids,storage_ids,total_hours,labor_value,materials_value,transport_value,moving_value,narrative,evidentiary_purpose,output_path,notes
